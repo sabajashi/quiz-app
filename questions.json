@@ -1,0 +1,47 @@
+[
+  {
+    "question": "რა არის JavaScript?",
+    "answers": [
+      { "text": "პროგრამირების ენა", "correct": true },
+      { "text": "ბრაუზერი", "correct": false },
+      { "text": "ოპერაციული სისტემა", "correct": false },
+      { "text": "მონაცემთა ბაზა", "correct": false }
+    ]
+  },
+  {
+    "question": "სად მუშაობს JavaScript?",
+    "answers": [
+      { "text": "მხოლოდ ტელეფონში", "correct": false },
+      { "text": "მხოლოდ კომპიუტერში", "correct": false },
+      { "text": "ბრაუზერში და სერვერზე", "correct": true },
+      { "text": "მხოლოდ სერვერზე", "correct": false }
+    ]
+  },
+  {
+    "question": "რას აკეთებს DOM?",
+    "answers": [
+      { "text": "ინტერნეტს აჩქარებს", "correct": false },
+      { "text": "HTML ელემენტების მართვას", "correct": true },
+      { "text": "სერვერს მართავს", "correct": false },
+      { "text": "კოდს კომპილაციას უკეთებს", "correct": false }
+    ]
+  },
+  {
+    "question": "რა არის fetch?",
+    "answers": [
+      { "text": "ფუნქცია მონაცემების მისაღებად", "correct": true },
+      { "text": "CSS თვისება", "correct": false },
+      { "text": "HTML ტეგი", "correct": false },
+      { "text": "ბრაუზერი", "correct": false }
+    ]
+  },
+  {
+    "question": "რა არის JSON?",
+    "answers": [
+      { "text": "მონაცემთა ფორმატი", "correct": true },
+      { "text": "პროგრამირების ენა", "correct": false },
+      { "text": "სერვერი", "correct": false },
+      { "text": "ბრაუზერი", "correct": false }
+    ]
+  }
+]
